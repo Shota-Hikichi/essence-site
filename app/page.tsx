@@ -1,10 +1,11 @@
 import Hero from '@/components/Hero';
 import HeroSlots from '@/components/HeroSlots';
+import Mechanism from '@/components/Mechanism';
 import ThinkingProcess from '@/components/ThinkingProcess';
 import Philosophy from '@/components/Philosophy';
 import Stats from '@/components/Stats';
 import Services from '@/components/Services';
-import Approach from '@/components/Approach';
+// import Approach from '@/components/Approach'; // Mechanism に統合のため非表示
 import Flow from '@/components/Flow';
 import Profile from '@/components/Profile';
 import Testimonials from '@/components/Testimonials';
@@ -23,13 +24,14 @@ export default function Home() {
     <>
       <Hero />
       <HeroSlots />
+      <Mechanism />
       <ThinkingProcess />
       <Philosophy />
       <Stats />
       <Services />
       {/* <Delto /> 一時非表示 */}
       <ReportSample />
-      <Approach />
+      {/* <Approach /> 「最短で成績が伸びる仕組み」(Mechanism) に統合のため非表示 */}
       <Flow />
       <Profile />
       <Testimonials />
