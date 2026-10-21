@@ -122,8 +122,8 @@ const featureData = {
       },
       {
         icon: <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9A071A" strokeWidth="2"><line x1="18" y1="20" x2="18" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="14" /></svg>,
-        title: '週次進捗レポート',
-        desc: '毎週末に詳細な進捗レポートを作成。保護者の方への共有にもお使いいただけます。',
+        title: '月次進捗レポート',
+        desc: '毎月末に詳細な進捗レポートを作成。保護者の方への共有にもお使いいただけます。',
         details: ['科目別の到達度分析', '前週との成長比較', '翌週の戦略提案', '保護者向け共有フォーマット'],
         highlighted: true,
         badge: 'フルコミット限定',

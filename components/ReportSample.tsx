@@ -3,9 +3,9 @@ export default function ReportSample() {
     <section className="animate-on-scroll" style={{ padding: '100px 0', background: 'var(--light-bg)', borderTop: '1px solid var(--border)' }}>
       <div className="container" style={{ textAlign: 'center' }}>
         <p className="section-label">Progress Report</p>
-        <h2 className="section-title">毎週届く、あなた専用の進捗レポート</h2>
+        <h2 className="section-title">あなた専用の進捗レポート</h2>
         <p className="section-subtitle" style={{ margin: '0 auto 56px' }}>
-          スタンダードプランでは月次、フルコミットプランでは週次で、学習の進捗を可視化した詳細レポートをお届けします。
+          スタンダードプラン・フルコミットプランでは、学習の進捗を可視化した詳細レポートを月次でお届けします。
         </p>
 
         {/* Report preview card */}

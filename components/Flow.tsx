@@ -15,7 +15,7 @@ const steps = [
   {
     phase: 'START',
     title: '15分の無料相談',
-    desc: 'LINEまたはWebから予約。現在の状況と志望校をざっくりお伺いし、Essenceが合うかどうかを一緒に確認します。',
+    desc: 'Webから予約。現在の状況と志望校をざっくりお伺いし、Essenceが合うかどうかを一緒に確認します。',
     meta: '所要時間 約15分',
     icon: (
       <svg {...iconProps}>

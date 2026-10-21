@@ -1,6 +1,6 @@
 import Hero from '@/components/Hero';
 import HeroSlots from '@/components/HeroSlots';
-import Mechanism from '@/components/Mechanism';
+// import Mechanism from '@/components/Mechanism'; // 「最短で成績が伸びる仕組み」詳細検討中のため一時非表示（復活時はこの行と <Mechanism /> のコメントを外す）
 import ThinkingProcess from '@/components/ThinkingProcess';
 import Philosophy from '@/components/Philosophy';
 import Stats from '@/components/Stats';
@@ -24,7 +24,7 @@ export default function Home() {
     <>
       <Hero />
       <HeroSlots />
-      <Mechanism />
+      {/* <Mechanism /> 「最短で成績が伸びる仕組み」詳細検討中のため一時非表示 */}
       <ThinkingProcess />
       <Philosophy />
       <Stats />

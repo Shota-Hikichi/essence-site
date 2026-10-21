@@ -81,7 +81,7 @@ export default function Plans() {
               <li><span className="plan-check">&#10003;</span> ロードマップ作成</li>
               <li><span className="plan-check">&#10003;</span> 学習管理</li>
               <li><span className="plan-check">&#10003;</span> 小論文添削（無制限）</li>
-              <li><span className="plan-check">&#10003;</span> 週次進捗レポート</li>
+              <li><span className="plan-check">&#10003;</span> 月次進捗レポート</li>
             </ul>
             <Link href="/plan/fullcommit" className="btn btn-outline" style={{ width: '100%', justifyContent: 'center' }}>
               詳細を見る

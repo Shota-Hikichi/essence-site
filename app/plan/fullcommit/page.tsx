@@ -8,11 +8,11 @@ import PlanCta from '@/components/plan/PlanCta';
 
 export const metadata = {
   title: 'フルコミットプラン',
-  description: '本気で第一志望合格を目指す方向けの最上位プラン。電話相談 回数・時間無制限、無制限の小論文添削、週次レポートで徹底伴走。大学受験オンラインコーチング「Essence」。',
+  description: '本気で第一志望合格を目指す方向けの最上位プラン。電話相談 回数・時間無制限、無制限の小論文添削、月次レポートで徹底伴走。大学受験オンラインコーチング「Essence」。',
   alternates: { canonical: 'https://www.essence-coaching.net/plan/fullcommit' },
   openGraph: {
     title: 'フルコミットプラン | Essence',
-    description: '回数・時間無制限の面談 × 無制限添削 × 週次レポートで徹底伴走。',
+    description: '回数・時間無制限の面談 × 無制限添削 × 月次レポートで徹底伴走。',
     url: 'https://www.essence-coaching.net/plan/fullcommit',
     type: 'website',
   },

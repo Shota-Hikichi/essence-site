@@ -10,7 +10,7 @@ const rows = [
   { label: '学習管理', minimum: '\u2713', standard: '\u2713', fullcommit: '\u2713' },
   { label: 'ロードマップ作成', minimum: '\u2014', standard: '\u2713', fullcommit: '\u2713（毎月更新）' },
   { label: '小論文添削', minimum: '\u2014', standard: '月3回', fullcommit: '無制限' },
-  { label: '進捗レポート', minimum: '\u2014', standard: '月次', fullcommit: '週次' },
+  { label: '進捗レポート', minimum: '\u2014', standard: '月次', fullcommit: '月次' },
   { label: '料金（税込）', minimum: '\u00A529,800', standard: '\u00A539,800', fullcommit: '\u00A549,800' },
 ];
 
