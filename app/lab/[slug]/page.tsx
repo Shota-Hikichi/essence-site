@@ -418,7 +418,7 @@ export default async function LabDetailPage({
               執筆者
             </p>
             <p style={{ fontSize: '15px', fontWeight: 700, color: '#2D2D3A', marginBottom: '6px' }}>
-              引地 祥太 <span style={{ fontSize: '12px', fontWeight: 400, color: '#6B7280' }}>／ Essence 代表・早稲田大学社会科学部</span>
+              引地 祥太 <span style={{ fontSize: '12px', fontWeight: 400, color: '#6B7280' }}>／ Essence 代表・早稲田大学社会科学部卒</span>
             </p>
             <p style={{ fontSize: '13px', color: '#4B5563', lineHeight: 1.9, marginBottom: '10px' }}>
               大学受験オンラインコーチング「Essence」代表。数百件の受験相談に応えてきた知見をもとに、志望校合格から逆算した学習設計を発信しています。
