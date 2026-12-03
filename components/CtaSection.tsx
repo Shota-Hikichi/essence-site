@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import CalEmbed from './CalEmbed';
 
 const planLabels: Record<string, string> = {
   minimum: 'ミニマム',
@@ -19,24 +20,33 @@ export default function CtaSection() {
   }, []);
 
   return (
-    <section className="cta-section" id="cta" style={{ cursor: 'auto' }}>
-      <div className="container animate-on-scroll scale-up">
-        <h2>まずは15分の無料相談から</h2>
-        <p>
+    <section className="cta-section" id="booking" style={{ cursor: 'auto', scrollMarginTop: '80px' }}>
+      <div className="container">
+        <div className="animate-on-scroll scale-up">
+          <h2>まずは15分の無料相談から</h2>
+          <p>
           引地（Hikky）本人が直接お答えします。受験のお悩み、学習計画の相談、プランのご質問など、お気軽にどうぞ。<br />
           無理な勧誘は一切いたしません。
-        </p>
+          </p>
+        </div>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '28px', marginTop: '8px' }}>
-          <a
-            href="https://qyzxk47dyy.jp.larksuite.com/scheduler/176525bd10e971ba"
-            className="btn btn-white"
-            style={{ cursor: 'pointer' }}
+          {/* Cal.com booking embed */}
+          <div
+            style={{
+              width: '100%',
+              maxWidth: '960px',
+              background: '#fff',
+              borderRadius: '16px',
+              padding: '16px',
+              boxShadow: '0 20px 60px rgba(0,0,0,0.25)',
+              textAlign: 'left',
+            }}
           >
-            無料相談を予約する
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <path d="M6 12l4-4-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-            </svg>
-          </a>
+            <p style={{ fontSize: '13px', color: '#6B7280', textAlign: 'center', margin: '4px 0 12px', lineHeight: 1.8 }}>
+              ご希望の日時を選んでそのままご予約いただけます。当日は Google Meet でお話しします。
+            </p>
+            <CalEmbed />
+          </div>
 
           {/* Slots - vertical layout */}
           {slots && (

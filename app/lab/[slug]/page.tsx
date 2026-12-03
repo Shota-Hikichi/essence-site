@@ -366,9 +366,7 @@ export default async function LabDetailPage({
             大学受験オンラインコーチングを提供しています。
           </p>
           <a
-            href="https://qyzxk47dyy.jp.larksuite.com/scheduler/176525bd10e971ba"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/#booking"
             style={{
               display: 'inline-flex',
               alignItems: 'center',

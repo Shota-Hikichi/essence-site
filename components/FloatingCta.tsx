@@ -15,7 +15,7 @@ export default function FloatingCta() {
 
   return (
     <a
-      href="https://qyzxk47dyy.jp.larksuite.com/scheduler/176525bd10e971ba"
+      href="/#booking"
       className={`floating-cta${show ? ' show' : ''}`}
     >
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none">

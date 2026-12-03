@@ -17,7 +17,7 @@ export default function Hero() {
             あなたの現在地と志望校の距離を逆算して、<br />
             合格点突破に必要なことだけを設計する本質コーチング
           </p>
-          <a href="https://qyzxk47dyy.jp.larksuite.com/scheduler/176525bd10e971ba" className="btn btn-primary hero-animate-text delay-3">
+          <a href="/#booking" className="btn btn-primary hero-animate-text delay-3">
             15分無料相談を予約する
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
               <path d="M6 12l4-4-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />

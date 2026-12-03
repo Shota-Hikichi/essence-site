@@ -11,7 +11,7 @@ export default function PlanCta({ planId }: PlanCtaProps) {
         <h2>まずは15分の無料相談から</h2>
         <p>あなたに最適なプランをご提案します。無理な勧誘は一切いたしません。</p>
         <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', flexWrap: 'wrap' as const }}>
-          <a href="https://qyzxk47dyy.jp.larksuite.com/scheduler/176525bd10e971ba" className="btn btn-white">
+          <a href="/#booking" className="btn btn-white">
             無料相談を予約する
           </a>
           {planId && (

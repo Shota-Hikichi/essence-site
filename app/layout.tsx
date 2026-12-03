@@ -147,7 +147,7 @@ const organizationJsonLd = {
     "@type": "ContactPoint",
     contactType: "customer support",
     availableLanguage: ["Japanese"],
-    url: `${SITE_URL}/#cta`,
+    url: `${SITE_URL}/#booking`,
   },
 };
 

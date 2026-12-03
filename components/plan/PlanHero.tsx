@@ -43,7 +43,7 @@ export default function PlanHero({ planName, tierLabel, price, description, show
             <span className="price-period">/月（税込）</span>
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' as const }}>
-            <a href="https://qyzxk47dyy.jp.larksuite.com/scheduler/176525bd10e971ba" className="btn btn-primary">
+            <a href="/#booking" className="btn btn-primary">
               無料相談で詳しく聞く
             </a>
             {planId && (

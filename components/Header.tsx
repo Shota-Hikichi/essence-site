@@ -13,7 +13,7 @@ const navItems = [
   { href: '/#contact', label: 'お問い合わせ' },
 ];
 
-const BOOKING_URL = 'https://qyzxk47dyy.jp.larksuite.com/scheduler/176525bd10e971ba';
+const BOOKING_URL = '/#booking';
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
