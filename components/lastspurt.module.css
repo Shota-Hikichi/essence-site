@@ -78,8 +78,6 @@
   font-weight: 600;
 }
 .terms dd { flex: 1; color: var(--text); margin: 0; }
-.remaining { color: var(--primary); font-weight: 700; }
-.soldOut { color: var(--text-secondary); font-weight: 700; }
 
 .ctaWrap { margin-top: auto; }
 .ctaNote {

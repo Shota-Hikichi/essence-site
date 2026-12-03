@@ -1,5 +1,5 @@
 import Hero from '@/components/Hero';
-import HeroSlots from '@/components/HeroSlots';
+import PlanClosedNotice from '@/components/PlanClosedNotice';
 // import Mechanism from '@/components/Mechanism'; // 「最短で成績が伸びる仕組み」詳細検討中のため一時非表示（復活時はこの行と <Mechanism /> のコメントを外す）
 import ThinkingProcess from '@/components/ThinkingProcess';
 import Philosophy from '@/components/Philosophy';
@@ -24,7 +24,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <HeroSlots />
+      <PlanClosedNotice />
       {/* <Mechanism /> 「最短で成績が伸びる仕組み」詳細検討中のため一時非表示 */}
       <ThinkingProcess />
       <Philosophy />

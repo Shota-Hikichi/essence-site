@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import PlanClosedNotice from './PlanClosedNotice';
 
 export default function Plans() {
   return (
@@ -10,8 +9,6 @@ export default function Plans() {
         <p className="section-subtitle" style={{ margin: '0 auto' }}>
           すべてのプランで引地（Hikky）本人がマンツーマンで指導します。各プランの内容はご利用中の方の確認用として掲載しています。
         </p>
-
-        <PlanClosedNotice />
 
         <div className="plans-grid">
           {/* Minimum */}

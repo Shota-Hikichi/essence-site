@@ -1,17 +1,12 @@
-'use client';
-
-import { useEffect, useState } from 'react';
 import styles from './lastspurt.module.css';
-
-const CAPACITY = 15;
 
 // 含まれる内容（文言・範囲は指示どおり固定。効果の断定・金額併記はしない）
 const includes: { text: string; note?: string }[] = [
   { text: '毎日の進捗確認・チャット無制限' },
   { text: '入試までの逆算ロードマップ（個別作成）' },
   { text: '過去問・添削の優先キュー' },
-  { text: '電話相談（月2回・30分）' },
-  { text: '保護者を含む三者面談（開始時に1回）' },
+  { text: '電話相談（週3回まで・1回最大1時間）' },
+  { text: '保護者を含む三者面談（回数上限なし）' },
   { text: 'Imashiru（過去問の合否判定ツール）使い放題', note: '※2027年3月31日まで' },
   { text: '合格ライン差分レポート（隔週・保護者にも共有）' },
   { text: 'パック生限定ライブ（年末・共通テスト前週・共通テスト直後の3回）＋アーカイブ' },
@@ -22,24 +17,14 @@ const includes: { text: string; note?: string }[] = [
 ];
 
 export default function LastSpurtPack() {
-  const [remaining, setRemaining] = useState<number | null>(null);
-
-  useEffect(() => {
-    fetch('/api/slots')
-      .then((r) => r.json())
-      .then((d) => { if (typeof d?.lastspurt === 'number') setRemaining(d.lastspurt); })
-      .catch(() => {});
-  }, []);
-
-  const soldOut = remaining === 0;
-
   return (
     <section className={styles.section} id="lastspurt">
       <div className={`container ${styles.inner}`}>
         <p className="section-label">Last Spurt</p>
         <h2 className="section-title">ラストスパート完全伴走パック</h2>
         <p className="section-subtitle" style={{ margin: '0 auto' }}>
-          直前期・限定募集。残り期間の計画と毎日の管理を、入試当日まで一貫して伴走する期間限定のパックです。
+          昨年度の直前期に圧倒的な成績向上を実現した、高密度サポートを限定でご提供します。
+          残り期間の計画と毎日の管理を、入試当日まで一貫して伴走します。
         </p>
 
         <div className={styles.grid}>
@@ -53,17 +38,7 @@ export default function LastSpurtPack() {
             <dl className={styles.terms}>
               <div>
                 <dt>定員</dt>
-                <dd>
-                  {CAPACITY}名
-                  {remaining !== null && (
-                    <>
-                      {'　'}
-                      {soldOut
-                        ? <span className={styles.soldOut}>満席（受付終了）</span>
-                        : <span className={styles.remaining}>残り{remaining}枠</span>}
-                    </>
-                  )}
-                </dd>
+                <dd>5名（目安）</dd>
               </div>
               <div>
                 <dt>申込締切</dt>
@@ -92,7 +67,7 @@ export default function LastSpurtPack() {
           <div className={`${styles.card} animate-on-scroll stagger-2`}>
             <h4 className={styles.listTitle}>含まれる内容</h4>
             <p className={styles.listLead}>
-              入試までの設計から、共通テスト後の出願判断、結果後の進路相談まで。
+              入試までの設計から、毎日の進捗管理、共通テスト後の出願判断、結果後の進路相談まで。直前期に必要な密度でまとめて伴走します。
             </p>
             <ul className={styles.list}>
               {includes.map((item) => (
