@@ -82,19 +82,18 @@ export default function HeroSlots() {
               <span
                 style={{
                   fontWeight: 700,
-                  color: val > 0 ? 'var(--primary)' : '#9CA3AF',
+                  color: key === 'lastspurt' && val > 0 ? 'var(--primary)' : '#9CA3AF',
                 }}
               >
-                {val > 0 ? `残り${val}枠` : key === 'lastspurt' ? '満席' : '要相談'}
+                {key === 'lastspurt' ? (val > 0 ? `残り${val}枠` : '満席') : '2026年度 受付終了'}
               </span>
             </div>
           ))}
         </div>
 
         <p style={{ fontSize: '10.5px', color: '#9CA3AF', textAlign: 'center', lineHeight: 1.8, marginTop: '2px', maxWidth: '640px' }}>
-          ※「要相談」枠はご決済順にご案内をさせていただいております。<br />
-          スタンダード／フルコミット次回開放は9月頃を予定しております。<br />
-          即時入会希望の場合は面談時にご相談ください。
+          通常プラン（ミニマム／スタンダード／フルコミット）の2026年度新規受付は終了しました。ご利用中の方はそのまま継続します。<br />
+          今年度の新規のご案内は「ラストスパート完全伴走パック」のみです。2027年度の募集は2027年3月開始予定です。
         </p>
       </div>
       <style>{`

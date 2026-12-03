@@ -64,22 +64,12 @@ export default function CtaSection() {
                       {planLabels[key] || key}
                     </div>
                     <div style={{
-                      fontSize: '15px',
+                      fontSize: key === 'lastspurt' ? '15px' : '13px',
                       fontWeight: 700,
-                      color: val > 0 ? '#fff' : 'rgba(255,255,255,0.4)',
+                      color: key === 'lastspurt' && val > 0 ? '#fff' : 'rgba(255,255,255,0.45)',
                     }}>
-                      {val > 0 ? `残り${val}枠` : key === 'lastspurt' ? '満席' : '要相談'}
+                      {key === 'lastspurt' ? (val > 0 ? `残り${val}枠` : '満席') : '2026年度 受付終了'}
                     </div>
-                    {val === 0 && key !== 'lastspurt' && (
-                      <div style={{ fontSize: '10px', color: 'rgba(255,255,255,0.55)', marginTop: '4px', letterSpacing: '0.2px', lineHeight: 1.5 }}>
-                        ご決済順にご案内
-                      </div>
-                    )}
-                    {val === 0 && (key === 'standard' || key === 'fullcommit') && (
-                      <div style={{ fontSize: '10px', color: 'rgba(255,255,255,0.45)', marginTop: '2px', letterSpacing: '0.2px' }}>
-                        次回開放：9月頃
-                      </div>
-                    )}
                   </div>
                 ))}
               </div>
@@ -91,9 +81,9 @@ export default function CtaSection() {
                 marginTop: '14px',
                 textAlign: 'center',
               }}>
-                ※「要相談」枠はご決済順にご案内をさせていただいております。<br />
-                スタンダード／フルコミット次回開放は<strong style={{ color: '#fff' }}>9月頃</strong>を予定しております。<br />
-                即時入会希望の場合は面談時にご相談ください。
+                通常プランの2026年度新規受付は終了しました。ご利用中の方はそのまま継続します。<br />
+                今年度の新規のご案内は「ラストスパート完全伴走パック」のみです。<br />
+                2027年度の募集は<strong style={{ color: '#fff' }}>2027年3月開始予定</strong>です。来年度のご相談も無料相談で承ります。
               </p>
             </div>
           )}

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import PlanClosedNotice from './PlanClosedNotice';
 
 export default function Plans() {
   return (
@@ -7,7 +8,7 @@ export default function Plans() {
         <p className="section-label">Plans</p>
         <h2 className="section-title">あなたに合ったプランを</h2>
         <p className="section-subtitle" style={{ margin: '0 auto' }}>
-          すべてのプランで引地（Hikky）本人がマンツーマンで指導します。無料相談もお気軽にどうぞ。
+          すべてのプランで引地（Hikky）本人がマンツーマンで指導します。各プランの内容はご利用中の方の確認用として掲載しています。
         </p>
         <div
           style={{
@@ -29,9 +30,13 @@ export default function Plans() {
           </svg>
           全プラン、引地本人によるマンツーマン指導
         </div>
+
+        <PlanClosedNotice />
+
         <div className="plans-grid">
           {/* Minimum */}
           <div className="plan-card animate-on-scroll stagger-1">
+            <span className="plan-closed">2026年度 新規受付終了</span>
             <h3 className="plan-name">ミニマム</h3>
             <div className="plan-price">
               &yen;29,800<span>/月</span>
@@ -50,6 +55,7 @@ export default function Plans() {
           {/* Standard */}
           <div className="plan-card featured animate-on-scroll stagger-2">
             <span className="plan-badge">人気 No.1</span>
+            <span className="plan-closed">2026年度 新規受付終了</span>
             <h3 className="plan-name">スタンダード</h3>
             <div className="plan-price">
               &yen;39,800<span>/月</span>
@@ -70,6 +76,7 @@ export default function Plans() {
 
           {/* Full Commit */}
           <div className="plan-card animate-on-scroll stagger-3">
+            <span className="plan-closed">2026年度 新規受付終了</span>
             <h3 className="plan-name">フルコミット</h3>
             <div className="plan-price">
               &yen;49,800<span>/月</span>
