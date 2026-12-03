@@ -13,6 +13,7 @@ import ReportSample from '@/components/ReportSample';
 // import Delto from '@/components/Delto'; // 一時非表示
 import PricingCompare from '@/components/PricingCompare';
 import Plans from '@/components/Plans';
+import LastSpurtPack from '@/components/LastSpurtPack';
 import CtaSection from '@/components/CtaSection';
 import FAQ from '@/components/FAQ';
 import News from '@/components/News';
@@ -37,6 +38,7 @@ export default function Home() {
       <Testimonials />
       <PricingCompare />
       <Plans />
+      <LastSpurtPack />
       <CtaSection />
       <FAQ />
       <News />

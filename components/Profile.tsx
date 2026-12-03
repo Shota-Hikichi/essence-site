@@ -18,7 +18,7 @@ export default function Profile() {
           <p className="profile-name">SHOTA HIKICHI</p>
           <h2 className="profile-name-ja">引地 祥太</h2>
           <p>
-            早稲田大学社会科学部在学中。高校3年生の冬、指定校推薦と自己推薦の2つに不合格となった経験から、
+            早稲田大学社会科学部卒業。高校3年生の冬、指定校推薦と自己推薦の2つに不合格となった経験から、
             そこから一般入試に向けて本格的な受験勉強を開始し、最終的に3学部への合格を勝ち取る。
             この経験を通じて「正しい方向への努力」の重要性を痛感し、2019年11月にオンライン受験コーチングサービス「Essence」を設立。
           </p>
@@ -30,12 +30,6 @@ export default function Profile() {
             入学後は自身が代表を務める会社での事業売却を経て、リクルート・楽天をはじめとする大手企業内でコンサルタントとして業務に従事。
             オンラインコーチング業界で初めて<strong style={{ color: 'var(--primary)' }}>コンサルティング的な思考</strong>を受験の文脈に落とし込む革新的なサービスを設計し、圧倒的な合格実績を残している。
           </p>
-          <div className="profile-tags">
-            <span className="profile-tag">早稲田大学社会科学部在学中</span>
-            <span className="profile-tag">2019年設立</span>
-            <span className="profile-tag">累計743名+指導</span>
-            <span className="profile-tag">超少人数制</span>
-          </div>
           <div className="profile-youtube-wrap" style={{ marginTop: '28px', display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
             <a
               href="https://youtu.be/QprTYCFTIdg"

@@ -9,7 +9,7 @@ interface PlanHeroProps {
   planId?: string;
 }
 
-export default function PlanHero({ planName, tierLabel, price, description, showPopularBadge, planId }: PlanHeroProps) {
+export default function PlanHero({ planName, tierLabel, price, description, showPopularBadge }: PlanHeroProps) {
   return (
     <section className="plan-hero">
       <div className="container">
@@ -42,15 +42,36 @@ export default function PlanHero({ planName, tierLabel, price, description, show
             <span className="price-amount">&yen;{price}</span>
             <span className="price-period">/月（税込）</span>
           </div>
+          {/* 2026年度は通常プランの新規受付終了。申込導線は無効化し、ページは既存生徒の確認用として残す */}
+          <div
+            style={{
+              display: 'inline-block',
+              padding: '12px 16px',
+              marginBottom: '20px',
+              background: '#F8F9FA',
+              border: '1px solid var(--border)',
+              borderLeft: '3px solid var(--primary)',
+              borderRadius: '8px',
+              fontSize: '13.5px',
+              lineHeight: 1.8,
+              color: '#4B5563',
+              textAlign: 'left',
+            }}
+          >
+            <strong style={{ color: '#2D2D3A' }}>2026年度の新規受付は終了しました。</strong>現在ご利用中の方は、そのまま継続します。<br />
+            今年度の新規のご案内は
+            <Link href="/#lastspurt" style={{ color: 'var(--primary)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
+              ラストスパート完全伴走パック
+            </Link>
+            のみです。2027年度の募集は2027年3月開始予定です。
+          </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' as const }}>
             <a href="/#booking" className="btn btn-primary">
               無料相談で詳しく聞く
             </a>
-            {planId && (
-              <Link href={`/checkout?plan=${planId}`} className="btn btn-outline">
-                このプランに申し込む
-              </Link>
-            )}
+            <Link href="/#lastspurt" className="btn btn-outline">
+              パックの詳細を見る
+            </Link>
           </div>
         </div>
       </div>

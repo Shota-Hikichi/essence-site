@@ -1,7 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 
-const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
+// 遅延生成: ビルド時（Preview など env 未設定の環境）にキーを要求しない
+const getStripe = () => new Stripe(process.env.STRIPE_SECRET_KEY!);
 
 const planAmounts: Record<string, number> = {
   test: 50,
@@ -18,6 +19,7 @@ const planNames: Record<string, string> = {
 };
 
 export async function POST(req: NextRequest) {
+  const stripe = getStripe();
   try {
     const { planId, email, name, phone } = await req.json();
 

@@ -2,10 +2,14 @@ import { NextRequest, NextResponse } from 'next/server';
 import Stripe from 'stripe';
 import { Resend } from 'resend';
 
-const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
-const resend = new Resend(process.env.RESEND_API_KEY!);
+// 遅延生成: ビルド時（Preview など env 未設定の環境）にキーを要求しない
+const getStripe = () => new Stripe(process.env.STRIPE_SECRET_KEY!);
+// 遅延生成: ビルド時（Preview など env 未設定の環境）にキーを要求しない
+const getResend = () => new Resend(process.env.RESEND_API_KEY!);
 
 export async function POST(req: NextRequest) {
+  const resend = getResend();
+  const stripe = getStripe();
   try {
     const { paymentIntentId } = await req.json();
 
