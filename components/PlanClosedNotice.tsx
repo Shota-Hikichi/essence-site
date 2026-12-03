@@ -50,10 +50,10 @@ export default function PlanClosedNotice() {
             </li>
           </ul>
           <div style={{ marginTop: '18px' }}>
-            <a href="#lastspurt" className="btn btn-primary" style={{ cursor: 'pointer' }}>
+            <a href="/plan/lastspurt" className="btn btn-primary" style={{ cursor: 'pointer' }}>
               パックの詳細を見る
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path d="M4 6l4 4 4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                <path d="M6 12l4-4-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
               </svg>
             </a>
           </div>

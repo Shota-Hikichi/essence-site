@@ -18,7 +18,7 @@ export default function PlanCta(_props: PlanCtaProps) {
           <a href="/#booking" className="btn btn-white">
             無料相談を予約する
           </a>
-          <Link href="/#lastspurt" className="btn btn-white" style={{ background: 'transparent', border: '2px solid #fff', color: '#fff' }}>
+          <Link href="/plan/lastspurt" className="btn btn-white" style={{ background: 'transparent', border: '2px solid #fff', color: '#fff' }}>
             パックの詳細を見る
           </Link>
         </div>

@@ -60,7 +60,7 @@ export default function PlanHero({ planName, tierLabel, price, description, show
           >
             <strong style={{ color: '#2D2D3A' }}>2026年度の新規受付は終了しました。</strong>現在ご利用中の方は、そのまま継続します。<br />
             今年度の新規のご案内は
-            <Link href="/#lastspurt" style={{ color: 'var(--primary)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
+            <Link href="/plan/lastspurt" style={{ color: 'var(--primary)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
               ラストスパート完全伴走パック
             </Link>
             のみです。2027年度の募集は2027年3月開始予定です。
@@ -69,7 +69,7 @@ export default function PlanHero({ planName, tierLabel, price, description, show
             <a href="/#booking" className="btn btn-primary">
               無料相談で詳しく聞く
             </a>
-            <Link href="/#lastspurt" className="btn btn-outline">
+            <Link href="/plan/lastspurt" className="btn btn-outline">
               パックの詳細を見る
             </Link>
           </div>

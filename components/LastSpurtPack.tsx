@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './lastspurt.module.css';
 
 // 含まれる内容（文言・範囲は指示どおり固定。効果の断定・金額併記はしない）
@@ -51,12 +52,17 @@ export default function LastSpurtPack() {
             </dl>
 
             <div className={styles.ctaWrap}>
-              <a href="/#booking" className="btn btn-primary" style={{ cursor: 'pointer' }}>
-                無料相談でパックの詳細を聞く
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                  <path d="M6 12l4-4-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                </svg>
-              </a>
+              <div className={styles.ctaRow}>
+                <a href="/#booking" className="btn btn-primary" style={{ cursor: 'pointer' }}>
+                  無料相談でパックの詳細を聞く
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M6 12l4-4-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                  </svg>
+                </a>
+                <Link href="/plan/lastspurt" className="btn btn-outline">
+                  詳細を見る
+                </Link>
+              </div>
               <p className={styles.ctaNote}>
                 お申込みは15分の無料相談でのご案内後に承ります。無理な勧誘は一切いたしません。
               </p>
