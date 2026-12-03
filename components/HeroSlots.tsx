@@ -6,6 +6,7 @@ const labels: Record<string, string> = {
   minimum: 'ミニマム',
   standard: 'スタンダード',
   fullcommit: 'フルコミット',
+  lastspurt: 'ラストスパートパック',
 };
 
 export default function HeroSlots() {
@@ -84,7 +85,7 @@ export default function HeroSlots() {
                   color: val > 0 ? 'var(--primary)' : '#9CA3AF',
                 }}
               >
-                {val > 0 ? `残り${val}枠` : '要相談'}
+                {val > 0 ? `残り${val}枠` : key === 'lastspurt' ? '満席' : '要相談'}
               </span>
             </div>
           ))}

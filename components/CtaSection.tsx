@@ -6,6 +6,7 @@ const planLabels: Record<string, string> = {
   minimum: 'ミニマム',
   standard: 'スタンダード',
   fullcommit: 'フルコミット',
+  lastspurt: 'ラストスパートパック',
 };
 
 export default function CtaSection() {
@@ -67,9 +68,9 @@ export default function CtaSection() {
                       fontWeight: 700,
                       color: val > 0 ? '#fff' : 'rgba(255,255,255,0.4)',
                     }}>
-                      {val > 0 ? `残り${val}枠` : '要相談'}
+                      {val > 0 ? `残り${val}枠` : key === 'lastspurt' ? '満席' : '要相談'}
                     </div>
-                    {val === 0 && (
+                    {val === 0 && key !== 'lastspurt' && (
                       <div style={{ fontSize: '10px', color: 'rgba(255,255,255,0.55)', marginTop: '4px', letterSpacing: '0.2px', lineHeight: 1.5 }}>
                         ご決済順にご案内
                       </div>

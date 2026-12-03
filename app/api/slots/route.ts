@@ -6,6 +6,7 @@ const defaultSlots: Record<string, number> = {
   minimum: 0,
   standard: 1,
   fullcommit: 1,
+  lastspurt: 15, // ラストスパート完全伴走パック（直前期・限定募集）定員15名
 };
 
 function getRedis() {
@@ -16,7 +17,8 @@ async function getSlots(): Promise<Record<string, number>> {
   const redis = getRedis();
   try {
     const data = await redis.get(SLOTS_KEY);
-    if (data) return JSON.parse(data);
+    // Merge defaults so keys added later (e.g. lastspurt) exist on older records
+    if (data) return { ...defaultSlots, ...JSON.parse(data) };
     // Initialize with defaults
     await redis.set(SLOTS_KEY, JSON.stringify(defaultSlots));
     return { ...defaultSlots };
@@ -51,7 +53,7 @@ export async function POST(req: NextRequest) {
     const current = await getSlots();
 
     for (const [key, value] of Object.entries(body)) {
-      if (key in current && typeof value === 'number') {
+      if (key in defaultSlots && typeof value === 'number') {
         current[key] = value;
       }
     }

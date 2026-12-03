@@ -8,6 +8,7 @@ const planLabels: Record<string, string> = {
   minimum: 'ミニマム',
   standard: 'スタンダード',
   fullcommit: 'フルコミット',
+  lastspurt: 'ラストスパートパック',
 };
 
 export default function AdminPage() {
