@@ -57,6 +57,11 @@ ul { list-style: none; }
   .cursor-dot, .cursor-ring { display: none; }
 }
 
+/* While the booking modal is open: show the OS cursor everywhere and hide the custom one
+   (the modal sits above the custom cursor's z-index, and the Cal.com iframe uses its own cursor). */
+html.booking-modal-open, html.booking-modal-open body, html.booking-modal-open a { cursor: auto; }
+html.booking-modal-open .cursor-dot, html.booking-modal-open .cursor-ring { opacity: 0; visibility: hidden; }
+
 /* ===== SCROLL ANIMATIONS ===== */
 .animate-on-scroll {
   opacity: 0;

@@ -44,11 +44,13 @@ export default function BookingModal() {
     const html = document.documentElement;
     const prev = html.style.overflow;
     html.style.overflow = 'hidden';
+    html.classList.add('booking-modal-open'); // default cursor + custom cursor hidden (see globals.css)
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') closeModal(); };
     document.addEventListener('keydown', onKey);
     closeBtnRef.current?.focus();
     return () => {
       html.style.overflow = prev;
+      html.classList.remove('booking-modal-open');
       document.removeEventListener('keydown', onKey);
     };
   }, [open, closeModal]);
@@ -89,11 +91,23 @@ export default function BookingModal() {
           display: flex; align-items: center; justify-content: center;
           padding: 16px;
           background: rgba(30, 8, 12, 0.55);
-          -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+          -webkit-backdrop-filter: blur(0px); backdrop-filter: blur(0px);
           opacity: 0; visibility: hidden; pointer-events: none;
-          transition: opacity 0.25s ease, visibility 0.25s ease;
+          transition:
+            opacity 0.28s ease,
+            visibility 0.28s ease,
+            -webkit-backdrop-filter 0.28s ease,
+            backdrop-filter 0.28s ease;
         }
-        .booking-modal.open { opacity: 1; visibility: visible; pointer-events: auto; }
+        .booking-modal.open {
+          opacity: 1; visibility: visible; pointer-events: auto;
+          -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+          transition:
+            opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+            visibility 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+            -webkit-backdrop-filter 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+            backdrop-filter 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
         .booking-modal-dialog {
           position: relative;
           width: min(1040px, 100%);
@@ -102,10 +116,37 @@ export default function BookingModal() {
           background: #fff; border-radius: 18px;
           box-shadow: 0 30px 80px rgba(0,0,0,0.35);
           padding: 28px 24px 20px;
-          transform: translateY(12px) scale(0.98);
-          transition: transform 0.25s ease;
+          opacity: 0;
+          transform: translateY(28px) scale(0.965);
+          filter: blur(6px);
+          transition:
+            opacity 0.22s ease,
+            transform 0.22s ease,
+            filter 0.22s ease;
         }
-        .booking-modal.open .booking-modal-dialog { transform: none; }
+        .booking-modal.open .booking-modal-dialog {
+          opacity: 1; transform: none; filter: blur(0);
+          transition:
+            opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.06s,
+            transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.06s,
+            filter 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.06s;
+        }
+        .booking-modal-head, .booking-modal-body, .booking-modal-close {
+          opacity: 0; transform: translateY(10px);
+          transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        .booking-modal.open .booking-modal-head {
+          opacity: 1; transform: none;
+          transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.22s, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.22s;
+        }
+        .booking-modal.open .booking-modal-body {
+          opacity: 1; transform: none;
+          transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.34s, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.34s;
+        }
+        .booking-modal.open .booking-modal-close {
+          opacity: 1; transform: none;
+          transition: opacity 0.5s ease 0.45s, transform 0.5s ease 0.45s;
+        }
         .booking-modal-close {
           position: absolute; top: 12px; right: 12px; z-index: 2;
           width: 40px; height: 40px; border-radius: 50%;
@@ -129,10 +170,15 @@ export default function BookingModal() {
           .booking-modal-dialog {
             max-height: 100dvh; border-radius: 18px 18px 0 0;
             padding: 56px 12px 16px;
-            transform: translateY(24px);
+            transform: translateY(40px);
           }
           .booking-modal-head { margin-bottom: 10px; }
           .booking-modal-title { font-size: 19px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .booking-modal, .booking-modal-dialog, .booking-modal-head, .booking-modal-body, .booking-modal-close {
+            transition-duration: 0.01s !important; transition-delay: 0s !important;
+          }
         }
       `}</style>
     </div>
