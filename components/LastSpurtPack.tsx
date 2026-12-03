@@ -47,7 +47,7 @@ export default function LastSpurtPack() {
               </div>
               <div>
                 <dt>期間</dt>
-                <dd>申込日〜第一志望の入試終了まで（最長 2027年2月28日）</dd>
+                <dd>申込日〜第一志望の入試終了まで（最長 2027年3月25日）</dd>
               </div>
             </dl>
 
