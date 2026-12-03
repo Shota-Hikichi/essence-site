@@ -4,6 +4,7 @@ import { Cormorant_Garamond, DM_Serif_Display, Noto_Sans_JP, Noto_Serif_JP } fro
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BookingModal from "@/components/BookingModal";
 import AnimationProvider from "@/components/AnimationProvider";
 
 const cormorantGaramond = Cormorant_Garamond({
@@ -199,6 +200,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <BookingModal />
       </body>
     </html>
   );

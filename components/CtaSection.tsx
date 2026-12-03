@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import CalEmbed from './CalEmbed';
 
 const planLabels: Record<string, string> = {
   minimum: 'ミニマム',
@@ -30,23 +29,15 @@ export default function CtaSection() {
           </p>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '28px', marginTop: '8px' }}>
-          {/* Cal.com booking embed */}
-          <div
-            style={{
-              width: '100%',
-              maxWidth: '960px',
-              background: '#fff',
-              borderRadius: '16px',
-              padding: '16px',
-              boxShadow: '0 20px 60px rgba(0,0,0,0.25)',
-              textAlign: 'left',
-            }}
-          >
-            <p style={{ fontSize: '13px', color: '#6B7280', textAlign: 'center', margin: '4px 0 12px', lineHeight: 1.8 }}>
-              ご希望の日時を選んでそのままご予約いただけます。当日は Google Meet でお話しします。
-            </p>
-            <CalEmbed />
-          </div>
+          <a href="/#booking" className="btn btn-white" style={{ cursor: 'pointer' }}>
+            無料相談を予約する
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M6 12l4-4-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            </svg>
+          </a>
+          <p style={{ fontSize: '12.5px', color: 'rgba(255,255,255,0.7)', marginTop: '-12px', lineHeight: 1.8 }}>
+            ボタンを押すと、その場で日程を選んでご予約いただけます（Google Meet）。
+          </p>
 
           {/* Slots - vertical layout */}
           {slots && (
