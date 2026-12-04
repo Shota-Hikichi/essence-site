@@ -6,8 +6,8 @@ const includes: { text: string; note?: string }[] = [
   { text: '毎日の進捗確認・チャット無制限' },
   { text: '入試までの逆算ロードマップ（個別作成）' },
   { text: '過去問・添削の優先キュー' },
-  { text: '電話相談（週3回まで・1回最大1時間）' },
-  { text: '保護者を含む三者面談（回数上限なし）' },
+  { text: '電話相談（月2回・1回30分）' },
+  { text: '保護者を含む三者面談（開始時に1回）' },
   { text: 'Imashiru（過去問の合否判定ツール）使い放題', note: '※2027年3月31日まで' },
   { text: '合格ライン差分レポート（隔週・保護者にも共有）' },
   { text: 'パック生限定ライブ（年末・共通テスト前週・共通テスト直後の3回）＋アーカイブ' },
@@ -39,7 +39,7 @@ export default function LastSpurtPack() {
             <dl className={styles.terms}>
               <div>
                 <dt>定員</dt>
-                <dd>5名（目安）</dd>
+                <dd>15名</dd>
               </div>
               <div>
                 <dt>申込締切</dt>
@@ -47,7 +47,7 @@ export default function LastSpurtPack() {
               </div>
               <div>
                 <dt>期間</dt>
-                <dd>申込日〜第一志望の入試終了まで（最長 2027年3月25日）</dd>
+                <dd>申込日〜第一志望の入試終了まで（最長 2027年2月28日）</dd>
               </div>
             </dl>
 
