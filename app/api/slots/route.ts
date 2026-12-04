@@ -1,12 +1,10 @@
 import { NextRequest, NextResponse } from 'next/server';
 import Redis from 'ioredis';
+import { DEFAULT_SLOTS } from '@/lib/slots';
 
 const SLOTS_KEY = 'essence:slots';
-const defaultSlots: Record<string, number> = {
-  minimum: 0,
-  standard: 1,
-  fullcommit: 1,
-};
+// 管理対象はスタンダード／フルコミットのみ（ミニマムは2026年度の新規受付終了のため非表示）
+const defaultSlots: Record<string, number> = { ...DEFAULT_SLOTS };
 
 function getRedis() {
   return new Redis(process.env.REDIS_URL!);

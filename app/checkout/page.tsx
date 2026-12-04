@@ -8,8 +8,8 @@ import Link from 'next/link';
 
 const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
 
+// 2026年度はスタンダード／フルコミットのみ限定で新規受付（ミニマムは受付終了のため選択不可）
 const plans = [
-  { id: 'minimum', name: 'ミニマム', price: 29800, features: ['チャットサポート', '電話相談 週1回（30分/回）', '学習管理'] },
   { id: 'standard', name: 'スタンダード', price: 39800, popular: true, features: ['チャットサポート', '電話相談 週2回（1時間/回）', 'ロードマップ作成', '学習管理', '小論文添削', '月次進捗レポート'] },
   { id: 'fullcommit', name: 'フルコミット', price: 49800, features: ['チャットサポート', '電話相談 回数・時間無制限', 'ロードマップ作成', '学習管理', '小論文添削（無制限）', '月次進捗レポート'] },
 ];
@@ -24,7 +24,8 @@ export default function CheckoutPage() {
 
 function CheckoutInner() {
   const searchParams = useSearchParams();
-  const initialPlan = searchParams.get('plan') || 'standard';
+  const requested = searchParams.get('plan');
+  const initialPlan = plans.some((p) => p.id === requested) ? (requested as string) : 'standard';
   const [selectedPlan, setSelectedPlan] = useState(initialPlan);
   const [email, setEmail] = useState('');
   const [name, setName] = useState('');

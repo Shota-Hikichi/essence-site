@@ -1,14 +1,12 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { OPEN_PLAN_LABELS } from '@/lib/slots';
 
 const ADMIN_KEY = 'essence-admin-2024';
 
-const planLabels: Record<string, string> = {
-  minimum: 'ミニマム',
-  standard: 'スタンダード',
-  fullcommit: 'フルコミット',
-};
+// 2026年度はスタンダード／フルコミットのみ限定で新規受付（ミニマムは受付終了のため管理対象外）
+const planLabels: Record<string, string> = { ...OPEN_PLAN_LABELS };
 
 export default function AdminPage() {
   const [authed, setAuthed] = useState(false);
@@ -78,7 +76,7 @@ export default function AdminPage() {
     <main style={{ paddingTop: '120px', paddingBottom: '80px', minHeight: '100vh', background: '#F8F9FA' }}>
       <div style={{ maxWidth: '640px', margin: '0 auto', padding: '0 24px' }}>
         <h1 style={{ fontSize: '28px', fontWeight: 700, marginBottom: '8px', color: '#2D2D3A' }}>管理画面</h1>
-        <p style={{ fontSize: '15px', color: '#6B7280', marginBottom: '40px' }}>残枠数を変更してサイトにリアルタイム反映されます。</p>
+        <p style={{ fontSize: '15px', color: '#6B7280', marginBottom: '40px' }}>新規受付の残枠を変更すると、トップのプラン一覧・各プランページ・受付案内に反映されます（0にすると満席表示・申込ボタン非表示）。</p>
 
         {/* Slots Management */}
         <div style={{ background: '#fff', borderRadius: '16px', padding: '32px', border: '1px solid #E5E7EB', marginBottom: '24px' }}>
